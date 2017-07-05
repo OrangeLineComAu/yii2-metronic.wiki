@@ -3,7 +3,8 @@ Industry Monitor uses a theme called [Metronic](http://keenthemes.com/) ([demo](
 
 We have tried to only extend the theme where needed and to avoid overrides, though we have overridden where the design has called for a look outside of Metronic's capability.
 
-## Using Metronic modules
+
+# Using Metronic modules
 
 Metronic is modular. You can quickly create new modules, by referencing the [demo's HTML](http://keenthemes.com/preview/metronic/theme/admin_4/) and whacking it into Industry Monitor for instant results. 
 
@@ -39,9 +40,40 @@ For example, to create a new ‘light portlet’;
 </div>
 ~~~
 
-## Styling Metronic
 
-Metronic has... a few `sass` files. 
+# Styling Metronic with CSS
+
+Metronic has just a couple of `sass` files...  
 [images/Metronic-Has-Many-Files.png]
 
-Since we are not restyling Metronic's design drastically, we mostly add custom CSS to the aptly named `custom.scss` file located at `/yii2-metronic/sass/layouts/layout4/custom.scss`
+We are trying not to reinvent the wheel / drastically change Metronic's design. We mostly add custom CSS to a single, aptly named `custom.scss` file. 
+
+**Custom CSS** `/yii2-metronic/sass/layouts/layout4/custom.scss`  
+**Custom Variables** `/yii2-metronic/sass/layouts/layout4/themes/_custom-variables.scss`
+
+In order to compile the CSS, we have a gulp task you can run via command line:
+
+cd to yii2-metronic on your machine, eg:
+~~~shell
+cd /Sites/yii2-metronic
+~~~
+Run the gulp task. it will run in the background and compile all the site's SASS for you each time you save:
+~~~shell
+gulp sass:watch
+~~~
+End the operation when you're finished by hitting CTRL+C.
+
+To minify all the site's CSS:
+
+cd to yii2-metronic on your machine, cd to the yii2 directory and run the minify command, eg:
+~~~shell
+cd /Sites/yii2-metronic
+gulp minify
+~~~
+
+Note: Gulp config file is located at `/yii2-metronic/gulpfile.js`
+
+
+# Code Formatting
+We use **4 spaces** for indentation.
+CSS is (mostly) written one element per line.
