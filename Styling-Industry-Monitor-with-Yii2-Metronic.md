@@ -11,7 +11,7 @@ Metronic is modular. You can quickly create new modules, by referencing the [dem
 For example, to create a new ‘light portlet’;
 
 1. Find the desired style of portlet [under Portlets > Light Portlets](http://keenthemes.com/preview/metronic/theme/admin_4/portlet_light.html), in the demo:  
-[[images/Light Portlet Demo.png]]
+[[images/Light-Portlet-Demo.png]]
 
 2. Inspect the HTML and grab a copy like the below, which you can use to generate a fully styled component for you to customise.  
 ~~~html
