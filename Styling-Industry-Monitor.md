@@ -44,7 +44,8 @@ For example, to create a new ‘light portlet’;
 
 # Styling Metronic with CSS
 
-Metronic has just a couple of `sass` files...  
+Metronic has just a couple of `sass` files...
+
 [[images/Metronic-Has-Many-Files.png]]
 
 We are trying not to reinvent the wheel / drastically change Metronic's design. We mostly add custom CSS to a single, aptly named `custom.scss` file. 
