@@ -42,42 +42,36 @@ For example, to create a new ‘light portlet’;
 ~~~
 
 
-# Styling Metronic with CSS
+# Styling Metronic
 
 Metronic has just a couple of `sass` files...
 
 [[images/Metronic-Has-Many-Files.png]]
 
-To avoid the exhaustion of sifting through and changing the many, many, _many_ available variables Metronic offers, we have opted not drastically change Metronic's design. We mostly add custom CSS to a single, aptly named `custom.scss` file. 
+## Stylesheets
 
-**Custom CSS** `/yii2-metronic/sass/layouts/layout4/custom.scss` 
+To avoid the exhaustion of sifting through and changing the many, many, _many_ available variables Metronic offers, we have opted not drastically change Metronic's design. We mostly add custom CSS to a single, aptly named `custom.scss` file, and a `_custom-variables.scss` file:
 
-Which is using a couple of custom variables: 
-**Custom Variables** `/yii2-metronic/sass/layouts/layout4/themes/_custom-variables.scss`
+* Custom CSS: [yii2-metronic/sass/layouts/layout4/custom.scss](../../blob/master/sass/layouts/layout4/custom.scss)
+* Custom Variables: [yii2-metronic/sass/layouts/layout4/themes/_custom-variables.scss](../../blob/master/sass/layouts/layout4/themes/_custom-variables.scss)
 
 ## Compiling
 
-In order to compile the CSS, we have a gulp task you can run via command line:
+In order to compile the site's CSS, cd (change directory) to the yii2-metronic folder on your machine and run the `sass:watch` gulp task. It will run in the background and compile all the site's SASS for you each time you save. End the operation when you're finished working via CTRL+C.
 
-cd to yii2-metronic on your machine, eg:
 ~~~shell
-cd /Sites/yii2-metronic
-~~~
-Run the gulp task. it will run in the background and compile all the site's SASS for you each time you save:
-~~~shell
+cd Sites/yii2-metronic
 gulp sass:watch
 ~~~
-End the operation when you're finished by hitting CTRL+C.
 
-To minify all the site's CSS:
+To minify the site's CSS, cd to the yii2-metronic folder on your machine and run the `minify` gulp task.
 
-cd to yii2-metronic on your machine, cd to the yii2 directory and run the minify command, eg:
 ~~~shell
-cd /Sites/yii2-metronic
+cd Sites/yii2-metronic
 gulp minify
 ~~~
 
-Note: Gulp config file is located at `/yii2-metronic/gulpfile.js`
+Note: Gulp config file is located at `yii2-metronic/gulpfile.js`
 
 
 # Code Formatting
