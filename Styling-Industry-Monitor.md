@@ -48,10 +48,14 @@ Metronic has just a couple of `sass` files...
 
 [[images/Metronic-Has-Many-Files.png]]
 
-We are trying not to reinvent the wheel / drastically change Metronic's design. We mostly add custom CSS to a single, aptly named `custom.scss` file. 
+To avoid the exhaustion of sifting through and changing the many, many, _many_ available variables Metronic offers, we have opted not drastically change Metronic's design. We mostly add custom CSS to a single, aptly named `custom.scss` file. 
 
-**Custom CSS** `/yii2-metronic/sass/layouts/layout4/custom.scss`  
+**Custom CSS** `/yii2-metronic/sass/layouts/layout4/custom.scss` 
+
+Which is using a couple of custom variables: 
 **Custom Variables** `/yii2-metronic/sass/layouts/layout4/themes/_custom-variables.scss`
+
+## Compiling
 
 In order to compile the CSS, we have a gulp task you can run via command line:
 
